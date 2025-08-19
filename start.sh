@@ -1,0 +1,1 @@
+sqlite3 music_store.db < src/init.sql
